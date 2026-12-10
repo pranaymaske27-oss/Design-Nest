@@ -1,0 +1,6 @@
+{
+  "name": "Design Nest",
+  "description": "AI-Powered Smart Interior Design Platform — Photograph. Imagine. Design.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
